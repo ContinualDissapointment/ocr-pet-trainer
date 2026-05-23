@@ -1,0 +1,25 @@
+# cloned dependencies (re-cloned automatically by train.py)
+edgeyolo/
+OIDv4_ToolKit/
+
+# downloaded images and converted dataset (large, re-downloadable)
+OID/
+dataset*/
+
+# training output (weights, logs)
+output/
+
+# python env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# model binaries — distribute via Releases, not git
+model/*.onnx
+model/*.pth
+
+# misc
+*.7z
+*.zip
